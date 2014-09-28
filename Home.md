@@ -1,1 +1,13 @@
-Welcome to the libexe wiki!
+libexe is a library to access the executable (EXE) format.
+
+At the moment the goal of this project is to provide functionality to parse EXE (PE/COFF) and the resources stored in them using libwrc.
+This functionality is used in libevt and libevx to parse EventLog messages from PE/COFF message files.
+
+Planned:
+* Multi-threading support
+* Python 3 support
+
+For more information see:
+* [How to build from source](https://github.com/libyal/libexe/wiki/Building)
+* [Downloads](https://googledrive.com/host/0B3fBvzttpiiSd1dKQVU0WGVESlU/)
+
