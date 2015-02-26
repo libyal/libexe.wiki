@@ -4,15 +4,21 @@ At the moment the goal of this project is to provide functionality to parse EXE 
 This functionality is used in libevt and libevx to parse EventLog messages from PE/COFF message files.
 
 Project information:
+
 * Status: experimental
 * Licence: LGPLv3+
 
-Planned:
-* Multi-threading support
+Work in progress:
+
 * Python 3 support
 
+Planned:
+
+* Multi-threading support
+
 For more information see:
+
 * [How to build from source](https://github.com/libyal/libexe/wiki/Building)
 * [Downloads](https://github.com/libyal/libexe/releases)
-* [Documentation](https://googledrive.com/host/0B3fBvzttpiiSd1dKQVU0WGVESlU/)
+* [Documentation](https://github.com/libyal/libexe/tree/master/documentation)
 

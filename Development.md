@@ -11,6 +11,7 @@ pyexe.get_version()
 ```
 import pyexe
 
+
 exe_file = pyexe.file()
 
 exe_file.open("cmd.exe")
@@ -18,11 +19,12 @@ exe_file.open("cmd.exe")
 exe_file.close()
 ```
 
-**Note that the explicit call to close is not required.**
+The explicit call to exe_file.close() is not required.
 
 ## Open file using a file-like object
 ```
 import pyexe
+
 
 file_object = open("cmd.exe", "rb")
 
@@ -33,7 +35,7 @@ exe_file.open_file_object(file_object)
 exe_file.close()
 ```
 
-**Note that the explicit call to close is not required.**
+The explicit call to exe_file.close() is not required.
 
 ## Also see
 ```
