@@ -5,12 +5,10 @@ This functionality is used in libevt and libevx to parse EventLog messages from 
 
 Project information:
 
-
 * Status: experimental
 * Licence: LGPLv3+
 
 Planned:
-
 
 * Multi-threading support
 
