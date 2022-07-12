@@ -25,21 +25,17 @@ Since pyexe is a wrapper around libexe it does not have a separate version.
 
 # Open file
 
-## Open a file by path
-
 ```
 exe_file = pyexe.file()
 
 exe_file.open("cmd.exe")
 
-...
-
 exe_file.close()
 ```
 
-The explicit call to exe_file.close() is not required. Close only must be called once all operations on the file have been completed.
+The explicit call to exe_file.close() is not required.
 
-## Open a file using a file-like object
+# Open file using a file-like object
 
 ```
 file_object = open("cmd.exe", "rb")
@@ -48,12 +44,10 @@ exe_file = pyexe.file()
 
 exe_file.open_file_object(file_object)
 
-...
-
 exe_file.close()
 ```
 
-The explicit call to exe_file.close() is not required. Close only must be called once all operations on the file have been completed and will not close the file-like object itself.
+The explicit call to exe_file.close() is not required.
 
 # Also see
 
