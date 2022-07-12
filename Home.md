@@ -16,5 +16,5 @@ For more information see:
 
 * [How to build from source](https://github.com/libyal/libexe/wiki/Building)
 * [Downloads](https://github.com/libyal/libexe/releases)
-* [Documentation](https://github.com/libyal/libexe/tree/master/documentation)
+* [Documentation](https://github.com/libyal/libexe/tree/main/documentation)
 
