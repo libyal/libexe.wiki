@@ -83,9 +83,9 @@ libexe provides both narrow and wide character string functions for filenames.
 The wide character equivalent of the open function is libexe_file_open_wide.
 By default libexe will only enable wide character string support on Windows since other operating systems have build-in support for UTF-8 narrow character strings.
 
-To compile with wide character support add --enable-wide-character-type=yes to configure, e.g.:
+To compile with wide character support add --enable-wide-character-type to configure, e.g.:
 ```
-./configure --enable-wide-character-type=yes
+./configure --enable-wide-character-type
 ```
 
 Or on Windows define WINAPI and either ``` _UNICODE ``` or ``` UNICODE ```
